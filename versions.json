@@ -3,8 +3,8 @@
   "releases": [
     {
       "minecraftVersion": "26.4",
-      "url": "https://cdn.modrinth.com/data/FLPjccnh/versions/1HGcdHf1/BasaltClient-26.4-1.0.0.jar?mr_download_reason=standalone",
-      "sha512": "F4EDAFC5CC6848D7E1475981C4DB2E94281CAABF1A44E5CEB0563FBC9E4BBE670844BFDD25F8DE70D6871B74DDFE93BC648994B1585BDCD254A0DCA24C2F56EC"
+      "url": "https://cdn.modrinth.com/data/FLPjccnh/versions/iEsl7YXT/BasaltClient-26.4-1.0.0.jar?mr_download_reason=standalone",
+      "sha512": "B49F7F4F98508A1D99A23FEEA5A31898293151BF9C40643839544DC7E5414E4ED5A05D45ADD34335075CC4938BCEC50CDD42652FB87716DE11DC3585C82253A0"
     },
     {
       "minecraftVersion": "26.3",
