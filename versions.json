@@ -3,13 +3,13 @@
   "releases": [
     {
       "minecraftVersion": "26.4",
-      "url": "https://cdn.modrinth.com/data/FLPjccnh/versions/1Gi3Od4y/BasaltClient-26.4-1.0.0.jar?mr_download_reason=standalone",
-      "sha512": "9A3AF2564A7E28F8230F5462856EA0430A5B1C56620D030EC25E07EA000C8680252B3B1AD3B7CBCABEFDDD0EA0746A6A7DF73F5FB7F81578954FB9674DD37711"
+      "url": "https://cdn.modrinth.com/data/FLPjccnh/versions/oVKSyEws/BasaltClient-26.4-1.0.0.jar?mr_download_reason=standalone",
+      "sha512": "5A9590EE7E3FA4C9F88FD32D4BFEAB21F7210C35F43C0B7D442896EBA198F51C5AF3C77C0D277363EB6BD1D39C60729D2882D0A71135A4C2AF9D88DDDEC7AD8C"
     },
     {
       "minecraftVersion": "26.3",
-      "url": "https://cdn.modrinth.com/data/FLPjccnh/versions/KiVDUZKv/BasaltClient-26.3-1.0.0.jar?mr_download_reason=standalone",
-      "sha512": "0A32B2566FC6CCC55FA553D22D825B3760D4C05C1C81E884786295D28DBC139A99F1D188F28DF40EDD7D8CE1DAD347C41AD043D845FA15874628451D6BFD4A28"
+      "url": "https://cdn.modrinth.com/data/FLPjccnh/versions/IN0m0SFD/BasaltClient-26.3-1.0.0.jar?mr_download_reason=standalone",
+      "sha512": "115701ACDAC27009F5A0260BEF1B4A0D62816B117684DE06931236B187429BD4CF341DC120E71F892CB23FAFC94B0A2640C643592F0D582DD50FD8864D0304A9"
     }
   ]
 }
